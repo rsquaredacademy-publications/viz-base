@@ -17,7 +17,7 @@ book:
   title: "Data Visualization with R"
   subtitle: "Base Graphics"
   author: "Aravind Hebbali"
-  date: last-modified
+  date: "2026-11-01" # change by hand when the text changes; last-modified moved it at every rebuild
   # Social metadata lives under `book:`: Quarto ignores the `website:` block in
   # book projects, so site-url/open-graph/twitter-card must be set here.
   site-url: https://viz-base.rsquaredacademy.com

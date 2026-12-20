@@ -1,5 +1,7 @@
 ---
-description: "Base R legends: position by coordinates or keyword, ncol and horiz layout, titles, the legend box, text styling and justification, and custom legend text."
+pagetitle: "Legends in base R plots with legend(): position and style"
+title-prefix: ""
+description: "Add and style legends in base R plots with legend(): position by coordinates or keywords, ncol and horiz, titles, box, justification and text."
 ---
 
 # Legends {#legend}
