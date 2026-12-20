@@ -1,5 +1,7 @@
 ---
-description: "Base R histograms with hist(): choosing breaks and the interval count, frequency tables, colour and borders, frequency labels, and skewed data with rbeta()."
+pagetitle: "Histograms in base R with hist(): bins, colors and labels"
+title-prefix: ""
+description: "Base R histograms with hist(): choose breaks and interval count, frequency density, bar and border colors, frequency labels and skewed distributions."
 ---
 
 # Histograms {#hist}
